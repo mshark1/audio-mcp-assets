@@ -1,0 +1,5122 @@
+{
+ "pack": {
+  "name": "audio-mcp alarm sounds",
+  "version": "0.1.0-draft",
+  "description": "Attention-getting alarms built from pings, horns, bells and sweeps, synthesized from scratch with audio-mcp.",
+  "made_with": "https://github.com/mshark1/audio-mcp"
+ },
+ "assets": [
+  {
+   "file": "alarm_quickening_pings.wav",
+   "description": "Pings that speed up and climb in pitch, then two firm horn blasts: something is about to need you.",
+   "steps": [
+    {
+     "tool": "audio_synthesize",
+     "args": {
+      "spec": {
+       "sample_rate": 48000,
+       "seed": 2330,
+       "layers": [
+        {
+         "wave": "sine",
+         "freq": 1050.0,
+         "start": 0.0,
+         "duration": 0.3,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0248,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1050.0,
+         "start": 0.0,
+         "duration": 0.3,
+         "gain_db": -19.88,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0558,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1050.0,
+         "start": 0.0,
+         "duration": 0.3,
+         "gain_db": -22.76,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1085,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1050.0,
+         "start": 0.0,
+         "duration": 0.3,
+         "gain_db": -32.62,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.2015,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1102.5,
+         "start": 0.5,
+         "duration": 0.3,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0248,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1102.5,
+         "start": 0.5,
+         "duration": 0.3,
+         "gain_db": -19.88,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0558,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1102.5,
+         "start": 0.5,
+         "duration": 0.3,
+         "gain_db": -22.76,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1085,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1102.5,
+         "start": 0.5,
+         "duration": 0.3,
+         "gain_db": -32.62,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.2015,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1157.62,
+         "start": 0.89,
+         "duration": 0.3,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0248,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1157.62,
+         "start": 0.89,
+         "duration": 0.3,
+         "gain_db": -19.88,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0558,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1157.62,
+         "start": 0.89,
+         "duration": 0.3,
+         "gain_db": -22.76,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1085,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1157.62,
+         "start": 0.89,
+         "duration": 0.3,
+         "gain_db": -32.62,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.2015,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1215.51,
+         "start": 1.1942,
+         "duration": 0.3,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0248,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1215.51,
+         "start": 1.1942,
+         "duration": 0.3,
+         "gain_db": -19.88,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0558,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1215.51,
+         "start": 1.1942,
+         "duration": 0.3,
+         "gain_db": -22.76,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1085,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1215.51,
+         "start": 1.1942,
+         "duration": 0.3,
+         "gain_db": -32.62,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.2015,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1276.28,
+         "start": 1.4315,
+         "duration": 0.3,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0248,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1276.28,
+         "start": 1.4315,
+         "duration": 0.3,
+         "gain_db": -19.88,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0558,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1276.28,
+         "start": 1.4315,
+         "duration": 0.3,
+         "gain_db": -22.76,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1085,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1276.28,
+         "start": 1.4315,
+         "duration": 0.3,
+         "gain_db": -32.62,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.2015,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1340.1,
+         "start": 1.6166,
+         "duration": 0.3,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0248,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1340.1,
+         "start": 1.6166,
+         "duration": 0.3,
+         "gain_db": -19.88,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0558,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1340.1,
+         "start": 1.6166,
+         "duration": 0.3,
+         "gain_db": -22.76,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1085,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1340.1,
+         "start": 1.6166,
+         "duration": 0.3,
+         "gain_db": -32.62,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.2015,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 1.8409,
+         "freq": 195.322,
+         "duration": 0.45,
+         "gain_db": -17.08,
+         "lowpass": 2600,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.12
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 1.8409,
+         "freq": 196.68,
+         "duration": 0.45,
+         "gain_db": -17.08,
+         "lowpass": 2600,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.12
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 2.4109,
+         "freq": 195.322,
+         "duration": 0.75,
+         "gain_db": -17.08,
+         "lowpass": 2600,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.12
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 2.4109,
+         "freq": 196.68,
+         "duration": 0.75,
+         "gain_db": -17.08,
+         "lowpass": 2600,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.12
+         }
+        }
+       ]
+      },
+      "output": "{tmp}/alarm_quickening_pings_dry.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_quickening_pings_dry.wav",
+      "operations": [
+       {
+        "op": "lowpass",
+        "hz": 2600
+       }
+      ],
+      "output": "{tmp}/alarm_quickening_pings_echo.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_quickening_pings_dry.wav",
+      "operations": [
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_quickening_pings_echo.wav",
+        "at": 0.19,
+        "gain_db": -7
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_quickening_pings_echo.wav",
+        "at": 0.38,
+        "gain_db": -17
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_quickening_pings_echo.wav",
+        "at": 0.57,
+        "gain_db": -27
+       },
+       {
+        "op": "trim_silence",
+        "threshold_db": -60,
+        "pad_ms": 0
+       },
+       {
+        "op": "fade_out",
+        "seconds": 0.05
+       },
+       {
+        "op": "normalize_lufs",
+        "lufs": -16,
+        "measure": "momentary_max",
+        "ceiling_db": -1.0
+       }
+      ],
+      "output": "{out}",
+      "overwrite": true
+     }
+    }
+   ],
+   "checks": [
+    {
+     "tool": "audio_analyze",
+     "field": "levels.clipped_samples",
+     "expect": 0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.true_peak_dbtp",
+     "max": -1.0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.lufs_momentary_max",
+     "expect": -16,
+     "tol": 0.1
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "silence.leading_s",
+     "max": 0.005
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "edges.end_amplitude",
+     "max": 0.01
+    }
+   ]
+  },
+  {
+   "file": "alarm_rise_fall_horn.wav",
+   "description": "One ping, then a horn that rises and falls, twice: act now.",
+   "steps": [
+    {
+     "tool": "audio_synthesize",
+     "args": {
+      "spec": {
+       "sample_rate": 48000,
+       "seed": 2099,
+       "layers": [
+        {
+         "wave": "sine",
+         "freq": 1320,
+         "start": 0,
+         "duration": 0.3,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0512,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1320,
+         "start": 0,
+         "duration": 0.3,
+         "gain_db": -19.88,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1152,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1320,
+         "start": 0,
+         "duration": 0.3,
+         "gain_db": -22.76,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.224,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1320,
+         "start": 0,
+         "duration": 0.3,
+         "gain_db": -32.62,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.297,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 0.5,
+         "freq": 189.343,
+         "freq_end": 440.339,
+         "duration": 0.31,
+         "gain_db": -17.39,
+         "lowpass": 3000,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.01
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 0.8,
+         "freq": 428.512,
+         "duration": 0.3,
+         "gain_db": -17.39,
+         "lowpass": 3000,
+         "highpass": 420,
+         "phase": 305.31,
+         "envelope": {
+          "attack": 0.01,
+          "release": 0.12
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 0.5,
+         "freq": 190.66,
+         "freq_end": 443.402,
+         "duration": 0.31,
+         "gain_db": -17.39,
+         "lowpass": 3000,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.01
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 0.8,
+         "freq": 431.493,
+         "duration": 0.3,
+         "gain_db": -17.39,
+         "lowpass": 3000,
+         "highpass": 420,
+         "phase": 165.28,
+         "envelope": {
+          "attack": 0.01,
+          "release": 0.12
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 1.1,
+         "freq": 428.512,
+         "freq_end": 205.557,
+         "duration": 0.41000000000000003,
+         "gain_db": -17.39,
+         "lowpass": 2400,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.01
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 1.5,
+         "freq": 209.273,
+         "duration": 0.05,
+         "gain_db": -17.39,
+         "lowpass": 2400,
+         "highpass": 420,
+         "phase": 131.04,
+         "envelope": {
+          "attack": 0.01,
+          "release": 0.12
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 1.1,
+         "freq": 431.493,
+         "freq_end": 206.987,
+         "duration": 0.41000000000000003,
+         "gain_db": -17.39,
+         "lowpass": 2400,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.01
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 1.5,
+         "freq": 210.729,
+         "duration": 0.05,
+         "gain_db": -17.39,
+         "lowpass": 2400,
+         "highpass": 420,
+         "phase": 77.44,
+         "envelope": {
+          "attack": 0.01,
+          "release": 0.12
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 1.75,
+         "freq": 189.343,
+         "freq_end": 440.339,
+         "duration": 0.31,
+         "gain_db": -17.39,
+         "lowpass": 3000,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.01
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 2.05,
+         "freq": 428.512,
+         "duration": 0.3,
+         "gain_db": -17.39,
+         "lowpass": 3000,
+         "highpass": 420,
+         "phase": 305.31,
+         "envelope": {
+          "attack": 0.01,
+          "release": 0.12
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 1.75,
+         "freq": 190.66,
+         "freq_end": 443.402,
+         "duration": 0.31,
+         "gain_db": -17.39,
+         "lowpass": 3000,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.01
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 2.05,
+         "freq": 431.493,
+         "duration": 0.3,
+         "gain_db": -17.39,
+         "lowpass": 3000,
+         "highpass": 420,
+         "phase": 165.28,
+         "envelope": {
+          "attack": 0.01,
+          "release": 0.12
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 2.35,
+         "freq": 428.512,
+         "freq_end": 205.557,
+         "duration": 0.41000000000000003,
+         "gain_db": -17.39,
+         "lowpass": 2400,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.01
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 2.75,
+         "freq": 209.273,
+         "duration": 0.05,
+         "gain_db": -17.39,
+         "lowpass": 2400,
+         "highpass": 420,
+         "phase": 131.04,
+         "envelope": {
+          "attack": 0.01,
+          "release": 0.12
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 2.35,
+         "freq": 431.493,
+         "freq_end": 206.987,
+         "duration": 0.41000000000000003,
+         "gain_db": -17.39,
+         "lowpass": 2400,
+         "highpass": 420,
+         "phase": 0.0,
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.01
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 2.75,
+         "freq": 210.729,
+         "duration": 0.05,
+         "gain_db": -17.39,
+         "lowpass": 2400,
+         "highpass": 420,
+         "phase": 77.44,
+         "envelope": {
+          "attack": 0.01,
+          "release": 0.12
+         }
+        }
+       ]
+      },
+      "output": "{tmp}/alarm_rise_fall_horn_dry.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_rise_fall_horn_dry.wav",
+      "operations": [
+       {
+        "op": "lowpass",
+        "hz": 2600
+       }
+      ],
+      "output": "{tmp}/alarm_rise_fall_horn_echo.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_rise_fall_horn_dry.wav",
+      "operations": [
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_rise_fall_horn_echo.wav",
+        "at": 0.19,
+        "gain_db": -7
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_rise_fall_horn_echo.wav",
+        "at": 0.38,
+        "gain_db": -17
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_rise_fall_horn_echo.wav",
+        "at": 0.57,
+        "gain_db": -27
+       },
+       {
+        "op": "trim_silence",
+        "threshold_db": -60,
+        "pad_ms": 0
+       },
+       {
+        "op": "fade_out",
+        "seconds": 0.05
+       },
+       {
+        "op": "normalize_lufs",
+        "lufs": -16,
+        "measure": "momentary_max",
+        "ceiling_db": -1.0
+       }
+      ],
+      "output": "{out}",
+      "overwrite": true
+     }
+    }
+   ],
+   "checks": [
+    {
+     "tool": "audio_analyze",
+     "field": "levels.clipped_samples",
+     "expect": 0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.true_peak_dbtp",
+     "max": -1.0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.lufs_momentary_max",
+     "expect": -16,
+     "tol": 0.1
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "silence.leading_s",
+     "max": 0.005
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "edges.end_amplitude",
+     "max": 0.01
+    }
+   ]
+  },
+  {
+   "file": "alarm_bell_and_ping.wav",
+   "description": "Four quick strikes on a low bell answered by a high ping, twice: attention, everyone.",
+   "steps": [
+    {
+     "tool": "audio_synthesize",
+     "args": {
+      "spec": {
+       "sample_rate": 48000,
+       "seed": 1962,
+       "layers": [
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0,
+         "duration": 0.854,
+         "gain_db": -28.31,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0976,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0,
+         "duration": 0.854,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.2196,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0,
+         "duration": 0.854,
+         "gain_db": -26.97,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.427,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0,
+         "duration": 0.854,
+         "gain_db": -36.83,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.793,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0,
+         "duration": 0.63,
+         "gain_db": -34.33,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.072,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0,
+         "duration": 0.63,
+         "gain_db": -30.12,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.162,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0,
+         "duration": 0.63,
+         "gain_db": -33.0,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.315,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0,
+         "duration": 0.63,
+         "gain_db": -42.85,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.585,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0,
+         "duration": 0.434,
+         "gain_db": -36.27,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0496,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0,
+         "duration": 0.434,
+         "gain_db": -32.06,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.1116,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0,
+         "duration": 0.434,
+         "gain_db": -34.93,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.217,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0,
+         "duration": 0.434,
+         "gain_db": -44.79,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.403,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0,
+         "duration": 0.196,
+         "gain_db": -46.73,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0224,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0,
+         "duration": 0.196,
+         "gain_db": -42.51,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0504,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0,
+         "duration": 0.196,
+         "gain_db": -45.39,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.098,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0,
+         "duration": 0.196,
+         "gain_db": -55.25,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.182,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.2,
+         "duration": 0.854,
+         "gain_db": -28.31,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0976,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.2,
+         "duration": 0.854,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.2196,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.2,
+         "duration": 0.854,
+         "gain_db": -26.97,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.427,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.2,
+         "duration": 0.854,
+         "gain_db": -36.83,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.793,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.2,
+         "duration": 0.63,
+         "gain_db": -34.33,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.072,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.2,
+         "duration": 0.63,
+         "gain_db": -30.12,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.162,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.2,
+         "duration": 0.63,
+         "gain_db": -33.0,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.315,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.2,
+         "duration": 0.63,
+         "gain_db": -42.85,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.585,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.2,
+         "duration": 0.434,
+         "gain_db": -36.27,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0496,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.2,
+         "duration": 0.434,
+         "gain_db": -32.06,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.1116,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.2,
+         "duration": 0.434,
+         "gain_db": -34.93,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.217,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.2,
+         "duration": 0.434,
+         "gain_db": -44.79,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.403,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.2,
+         "duration": 0.196,
+         "gain_db": -46.73,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0224,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.2,
+         "duration": 0.196,
+         "gain_db": -42.51,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0504,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.2,
+         "duration": 0.196,
+         "gain_db": -45.39,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.098,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.2,
+         "duration": 0.196,
+         "gain_db": -55.25,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.182,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.4,
+         "duration": 0.854,
+         "gain_db": -28.31,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0976,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.4,
+         "duration": 0.854,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.2196,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.4,
+         "duration": 0.854,
+         "gain_db": -26.97,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.427,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.4,
+         "duration": 0.854,
+         "gain_db": -36.83,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.793,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.4,
+         "duration": 0.63,
+         "gain_db": -34.33,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.072,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.4,
+         "duration": 0.63,
+         "gain_db": -30.12,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.162,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.4,
+         "duration": 0.63,
+         "gain_db": -33.0,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.315,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.4,
+         "duration": 0.63,
+         "gain_db": -42.85,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.585,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.4,
+         "duration": 0.434,
+         "gain_db": -36.27,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0496,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.4,
+         "duration": 0.434,
+         "gain_db": -32.06,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.1116,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.4,
+         "duration": 0.434,
+         "gain_db": -34.93,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.217,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.4,
+         "duration": 0.434,
+         "gain_db": -44.79,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.403,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.4,
+         "duration": 0.196,
+         "gain_db": -46.73,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0224,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.4,
+         "duration": 0.196,
+         "gain_db": -42.51,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0504,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.4,
+         "duration": 0.196,
+         "gain_db": -45.39,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.098,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.4,
+         "duration": 0.196,
+         "gain_db": -55.25,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.182,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.6,
+         "duration": 0.854,
+         "gain_db": -28.31,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0976,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.6,
+         "duration": 0.854,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.2196,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.6,
+         "duration": 0.854,
+         "gain_db": -26.97,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.427,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 0.6,
+         "duration": 0.854,
+         "gain_db": -36.83,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.793,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.6,
+         "duration": 0.63,
+         "gain_db": -34.33,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.072,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.6,
+         "duration": 0.63,
+         "gain_db": -30.12,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.162,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.6,
+         "duration": 0.63,
+         "gain_db": -33.0,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.315,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 0.6,
+         "duration": 0.63,
+         "gain_db": -42.85,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.585,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.6,
+         "duration": 0.434,
+         "gain_db": -36.27,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0496,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.6,
+         "duration": 0.434,
+         "gain_db": -32.06,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.1116,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.6,
+         "duration": 0.434,
+         "gain_db": -34.93,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.217,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 0.6,
+         "duration": 0.434,
+         "gain_db": -44.79,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.403,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.6,
+         "duration": 0.196,
+         "gain_db": -46.73,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0224,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.6,
+         "duration": 0.196,
+         "gain_db": -42.51,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0504,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.6,
+         "duration": 0.196,
+         "gain_db": -45.39,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.098,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 0.6,
+         "duration": 0.196,
+         "gain_db": -55.25,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.182,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1480,
+         "start": 0.95,
+         "duration": 0.5,
+         "gain_db": -26.38,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0528,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1480,
+         "start": 0.95,
+         "duration": 0.5,
+         "gain_db": -22.16,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1188,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1480,
+         "start": 0.95,
+         "duration": 0.5,
+         "gain_db": -25.04,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.231,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1480,
+         "start": 0.95,
+         "duration": 0.5,
+         "gain_db": -34.89,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.429,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.5,
+         "duration": 0.854,
+         "gain_db": -28.31,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0976,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.5,
+         "duration": 0.854,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.2196,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.5,
+         "duration": 0.854,
+         "gain_db": -26.97,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.427,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.5,
+         "duration": 0.854,
+         "gain_db": -36.83,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.793,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.5,
+         "duration": 0.63,
+         "gain_db": -34.33,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.072,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.5,
+         "duration": 0.63,
+         "gain_db": -30.12,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.162,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.5,
+         "duration": 0.63,
+         "gain_db": -33.0,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.315,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.5,
+         "duration": 0.63,
+         "gain_db": -42.85,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.585,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.5,
+         "duration": 0.434,
+         "gain_db": -36.27,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0496,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.5,
+         "duration": 0.434,
+         "gain_db": -32.06,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.1116,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.5,
+         "duration": 0.434,
+         "gain_db": -34.93,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.217,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.5,
+         "duration": 0.434,
+         "gain_db": -44.79,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.403,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.5,
+         "duration": 0.196,
+         "gain_db": -46.73,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0224,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.5,
+         "duration": 0.196,
+         "gain_db": -42.51,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0504,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.5,
+         "duration": 0.196,
+         "gain_db": -45.39,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.098,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.5,
+         "duration": 0.196,
+         "gain_db": -55.25,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.182,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.7,
+         "duration": 0.854,
+         "gain_db": -28.31,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0976,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.7,
+         "duration": 0.854,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.2196,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.7,
+         "duration": 0.854,
+         "gain_db": -26.97,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.427,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.7,
+         "duration": 0.854,
+         "gain_db": -36.83,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.793,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.7,
+         "duration": 0.63,
+         "gain_db": -34.33,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.072,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.7,
+         "duration": 0.63,
+         "gain_db": -30.12,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.162,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.7,
+         "duration": 0.63,
+         "gain_db": -33.0,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.315,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.7,
+         "duration": 0.63,
+         "gain_db": -42.85,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.585,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.7,
+         "duration": 0.434,
+         "gain_db": -36.27,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0496,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.7,
+         "duration": 0.434,
+         "gain_db": -32.06,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.1116,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.7,
+         "duration": 0.434,
+         "gain_db": -34.93,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.217,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.7,
+         "duration": 0.434,
+         "gain_db": -44.79,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.403,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.7,
+         "duration": 0.196,
+         "gain_db": -46.73,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0224,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.7,
+         "duration": 0.196,
+         "gain_db": -42.51,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0504,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.7,
+         "duration": 0.196,
+         "gain_db": -45.39,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.098,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.7,
+         "duration": 0.196,
+         "gain_db": -55.25,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.182,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.9,
+         "duration": 0.854,
+         "gain_db": -28.31,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0976,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.9,
+         "duration": 0.854,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.2196,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.9,
+         "duration": 0.854,
+         "gain_db": -26.97,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.427,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 1.9,
+         "duration": 0.854,
+         "gain_db": -36.83,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.793,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.9,
+         "duration": 0.63,
+         "gain_db": -34.33,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.072,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.9,
+         "duration": 0.63,
+         "gain_db": -30.12,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.162,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.9,
+         "duration": 0.63,
+         "gain_db": -33.0,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.315,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 1.9,
+         "duration": 0.63,
+         "gain_db": -42.85,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.585,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.9,
+         "duration": 0.434,
+         "gain_db": -36.27,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0496,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.9,
+         "duration": 0.434,
+         "gain_db": -32.06,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.1116,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.9,
+         "duration": 0.434,
+         "gain_db": -34.93,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.217,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 1.9,
+         "duration": 0.434,
+         "gain_db": -44.79,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.403,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.9,
+         "duration": 0.196,
+         "gain_db": -46.73,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0224,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.9,
+         "duration": 0.196,
+         "gain_db": -42.51,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0504,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.9,
+         "duration": 0.196,
+         "gain_db": -45.39,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.098,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 1.9,
+         "duration": 0.196,
+         "gain_db": -55.25,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.182,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 2.1,
+         "duration": 0.854,
+         "gain_db": -28.31,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0976,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 2.1,
+         "duration": 0.854,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.2196,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 2.1,
+         "duration": 0.854,
+         "gain_db": -26.97,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.427,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 620,
+         "start": 2.1,
+         "duration": 0.854,
+         "gain_db": -36.83,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.793,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 2.1,
+         "duration": 0.63,
+         "gain_db": -34.33,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.072,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 2.1,
+         "duration": 0.63,
+         "gain_db": -30.12,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.162,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 2.1,
+         "duration": 0.63,
+         "gain_db": -33.0,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.315,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1240,
+         "start": 2.1,
+         "duration": 0.63,
+         "gain_db": -42.85,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.585,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 2.1,
+         "duration": 0.434,
+         "gain_db": -36.27,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0496,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 2.1,
+         "duration": 0.434,
+         "gain_db": -32.06,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.1116,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 2.1,
+         "duration": 0.434,
+         "gain_db": -34.93,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.217,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1711.2,
+         "start": 2.1,
+         "duration": 0.434,
+         "gain_db": -44.79,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.403,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 2.1,
+         "duration": 0.196,
+         "gain_db": -46.73,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0224,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 2.1,
+         "duration": 0.196,
+         "gain_db": -42.51,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.0504,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 2.1,
+         "duration": 0.196,
+         "gain_db": -45.39,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.098,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 3348.0,
+         "start": 2.1,
+         "duration": 0.196,
+         "gain_db": -55.25,
+         "envelope": {
+          "attack": 0.002,
+          "decay": 0.182,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1480,
+         "start": 2.45,
+         "duration": 0.5,
+         "gain_db": -26.38,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0528,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1480,
+         "start": 2.45,
+         "duration": 0.5,
+         "gain_db": -22.16,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1188,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1480,
+         "start": 2.45,
+         "duration": 0.5,
+         "gain_db": -25.04,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.231,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1480,
+         "start": 2.45,
+         "duration": 0.5,
+         "gain_db": -34.89,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.429,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        }
+       ]
+      },
+      "output": "{tmp}/alarm_bell_and_ping_dry.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_bell_and_ping_dry.wav",
+      "operations": [
+       {
+        "op": "lowpass",
+        "hz": 2600
+       }
+      ],
+      "output": "{tmp}/alarm_bell_and_ping_echo.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_bell_and_ping_dry.wav",
+      "operations": [
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_bell_and_ping_echo.wav",
+        "at": 0.19,
+        "gain_db": -7
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_bell_and_ping_echo.wav",
+        "at": 0.38,
+        "gain_db": -17
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_bell_and_ping_echo.wav",
+        "at": 0.57,
+        "gain_db": -27
+       },
+       {
+        "op": "trim_silence",
+        "threshold_db": -60,
+        "pad_ms": 0
+       },
+       {
+        "op": "fade_out",
+        "seconds": 0.05
+       },
+       {
+        "op": "normalize_lufs",
+        "lufs": -16,
+        "measure": "momentary_max",
+        "ceiling_db": -1.0
+       }
+      ],
+      "output": "{out}",
+      "overwrite": true
+     }
+    }
+   ],
+   "checks": [
+    {
+     "tool": "audio_analyze",
+     "field": "levels.clipped_samples",
+     "expect": 0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.true_peak_dbtp",
+     "max": -1.0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.lufs_momentary_max",
+     "expect": -16,
+     "tol": 0.1
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "silence.leading_s",
+     "max": 0.005
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "edges.end_amplitude",
+     "max": 0.01
+    }
+   ]
+  },
+  {
+   "file": "alarm_rising_sweeps.wav",
+   "description": "Three rising sweeps, each with a faint repeat, then three fast ones: urgent but not harsh.",
+   "steps": [
+    {
+     "tool": "audio_synthesize",
+     "args": {
+      "spec": {
+       "sample_rate": 48000,
+       "seed": 2030,
+       "layers": [
+        {
+         "wave": "sine",
+         "freq": 800,
+         "freq_end": 1700,
+         "start": 0,
+         "duration": 0.3,
+         "gain_db": -11.06,
+         "envelope": {
+          "attack": 0.02,
+          "release": 0.06
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 800,
+         "freq_end": 1700,
+         "start": 0.36,
+         "duration": 0.3,
+         "gain_db": -23.1,
+         "envelope": {
+          "attack": 0.02,
+          "release": 0.06
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 800,
+         "freq_end": 1700,
+         "start": 0.7,
+         "duration": 0.3,
+         "gain_db": -11.06,
+         "envelope": {
+          "attack": 0.02,
+          "release": 0.06
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 800,
+         "freq_end": 1700,
+         "start": 1.06,
+         "duration": 0.3,
+         "gain_db": -23.1,
+         "envelope": {
+          "attack": 0.02,
+          "release": 0.06
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 800,
+         "freq_end": 1700,
+         "start": 1.4,
+         "duration": 0.3,
+         "gain_db": -11.06,
+         "envelope": {
+          "attack": 0.02,
+          "release": 0.06
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 800,
+         "freq_end": 1700,
+         "start": 1.76,
+         "duration": 0.3,
+         "gain_db": -23.1,
+         "envelope": {
+          "attack": 0.02,
+          "release": 0.06
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 800,
+         "freq_end": 1700,
+         "start": 2.1,
+         "duration": 0.17,
+         "gain_db": -11.06,
+         "envelope": {
+          "attack": 0.02,
+          "release": 0.06
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 800,
+         "freq_end": 1700,
+         "start": 2.32,
+         "duration": 0.17,
+         "gain_db": -11.06,
+         "envelope": {
+          "attack": 0.02,
+          "release": 0.06
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 800,
+         "freq_end": 1700,
+         "start": 2.54,
+         "duration": 0.17,
+         "gain_db": -11.06,
+         "envelope": {
+          "attack": 0.02,
+          "release": 0.06
+         }
+        }
+       ]
+      },
+      "output": "{tmp}/alarm_rising_sweeps_dry.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_rising_sweeps_dry.wav",
+      "operations": [
+       {
+        "op": "lowpass",
+        "hz": 2600
+       }
+      ],
+      "output": "{tmp}/alarm_rising_sweeps_echo.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_rising_sweeps_dry.wav",
+      "operations": [
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_rising_sweeps_echo.wav",
+        "at": 0.19,
+        "gain_db": -7
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_rising_sweeps_echo.wav",
+        "at": 0.38,
+        "gain_db": -17
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_rising_sweeps_echo.wav",
+        "at": 0.57,
+        "gain_db": -27
+       },
+       {
+        "op": "trim_silence",
+        "threshold_db": -60,
+        "pad_ms": 0
+       },
+       {
+        "op": "fade_out",
+        "seconds": 0.05
+       },
+       {
+        "op": "normalize_lufs",
+        "lufs": -16,
+        "measure": "momentary_max",
+        "ceiling_db": -1.0
+       }
+      ],
+      "output": "{out}",
+      "overwrite": true
+     }
+    }
+   ],
+   "checks": [
+    {
+     "tool": "audio_analyze",
+     "field": "levels.clipped_samples",
+     "expect": 0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.true_peak_dbtp",
+     "max": -1.0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.lufs_momentary_max",
+     "expect": -16,
+     "tol": 0.1
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "silence.leading_s",
+     "max": 0.005
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "edges.end_amplitude",
+     "max": 0.01
+    }
+   ]
+  },
+  {
+   "file": "alarm_pings_and_horn.wav",
+   "description": "Two quick pings answered by a low horn, then again a step higher: waiting for a response.",
+   "steps": [
+    {
+     "tool": "audio_synthesize",
+     "args": {
+      "spec": {
+       "sample_rate": 48000,
+       "seed": 2101,
+       "layers": [
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "D6",
+           0.22
+          ],
+          [
+           "D6",
+           0.3
+          ],
+          [
+           "rest",
+           0.93
+          ],
+          [
+           "E6",
+           0.22
+          ],
+          [
+           "E6",
+           0.3
+          ]
+         ],
+         "start": 0,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0304,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "D6",
+           0.22
+          ],
+          [
+           "D6",
+           0.3
+          ],
+          [
+           "rest",
+           0.93
+          ],
+          [
+           "E6",
+           0.22
+          ],
+          [
+           "E6",
+           0.3
+          ]
+         ],
+         "start": 0,
+         "gain_db": -19.88,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0684,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "D6",
+           0.22
+          ],
+          [
+           "D6",
+           0.3
+          ],
+          [
+           "rest",
+           0.93
+          ],
+          [
+           "E6",
+           0.22
+          ],
+          [
+           "E6",
+           0.3
+          ]
+         ],
+         "start": 0,
+         "gain_db": -22.76,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.133,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "D6",
+           0.22
+          ],
+          [
+           "D6",
+           0.3
+          ],
+          [
+           "rest",
+           0.93
+          ],
+          [
+           "E6",
+           0.22
+          ],
+          [
+           "E6",
+           0.3
+          ]
+         ],
+         "start": 0,
+         "gain_db": -32.62,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.217,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "start": 0.55,
+         "sequence": [
+          [
+           "E3",
+           0.65
+          ],
+          [
+           "rest",
+           0.8
+          ],
+          [
+           "F#3",
+           0.65
+          ]
+         ],
+         "gain_db": -13.56,
+         "lowpass": 2600,
+         "highpass": 420,
+         "vibrato": {
+          "rate_hz": 5,
+          "depth_cents": 6
+         },
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.12
+         }
+        }
+       ]
+      },
+      "output": "{tmp}/alarm_pings_and_horn_dry.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_pings_and_horn_dry.wav",
+      "operations": [
+       {
+        "op": "lowpass",
+        "hz": 2600
+       }
+      ],
+      "output": "{tmp}/alarm_pings_and_horn_echo.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_pings_and_horn_dry.wav",
+      "operations": [
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_pings_and_horn_echo.wav",
+        "at": 0.19,
+        "gain_db": -7
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_pings_and_horn_echo.wav",
+        "at": 0.38,
+        "gain_db": -17
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_pings_and_horn_echo.wav",
+        "at": 0.57,
+        "gain_db": -27
+       },
+       {
+        "op": "trim_silence",
+        "threshold_db": -60,
+        "pad_ms": 0
+       },
+       {
+        "op": "fade_out",
+        "seconds": 0.05
+       },
+       {
+        "op": "normalize_lufs",
+        "lufs": -16,
+        "measure": "momentary_max",
+        "ceiling_db": -1.0
+       }
+      ],
+      "output": "{out}",
+      "overwrite": true
+     }
+    }
+   ],
+   "checks": [
+    {
+     "tool": "audio_analyze",
+     "field": "levels.clipped_samples",
+     "expect": 0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.true_peak_dbtp",
+     "max": -1.0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.lufs_momentary_max",
+     "expect": -16,
+     "tol": 0.1
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "silence.leading_s",
+     "max": 0.005
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "edges.end_amplitude",
+     "max": 0.01
+    }
+   ]
+  },
+  {
+   "file": "alarm_two_tone_horn.wav",
+   "description": "A horn rocking between two notes with a ping on every beat: continuous general alarm.",
+   "steps": [
+    {
+     "tool": "audio_synthesize",
+     "args": {
+      "spec": {
+       "sample_rate": 48000,
+       "seed": 2033,
+       "layers": [
+        {
+         "wave": "saw",
+         "start": 0,
+         "sequence": [
+          [
+           "A3",
+           0.4
+          ],
+          [
+           "rest",
+           0.05
+          ],
+          [
+           "D4",
+           0.4
+          ],
+          [
+           "rest",
+           0.05
+          ],
+          [
+           "A3",
+           0.4
+          ],
+          [
+           "rest",
+           0.05
+          ],
+          [
+           "D4",
+           0.4
+          ],
+          [
+           "rest",
+           0.05
+          ],
+          [
+           "A3",
+           0.4
+          ],
+          [
+           "rest",
+           0.05
+          ],
+          [
+           "D4",
+           0.4
+          ],
+          [
+           "rest",
+           0.05
+          ]
+         ],
+         "gain_db": -15.14,
+         "lowpass": 2600,
+         "highpass": 420,
+         "vibrato": {
+          "rate_hz": 5,
+          "depth_cents": 6
+         },
+         "envelope": {
+          "attack": 0.04,
+          "release": 0.12
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ]
+         ],
+         "start": 0,
+         "gain_db": -28.31,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0272,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ]
+         ],
+         "start": 0,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0612,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ]
+         ],
+         "start": 0,
+         "gain_db": -26.97,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.119,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ],
+          [
+           "E6",
+           0.45
+          ]
+         ],
+         "start": 0,
+         "gain_db": -36.83,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.221,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        }
+       ]
+      },
+      "output": "{tmp}/alarm_two_tone_horn_dry.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_two_tone_horn_dry.wav",
+      "operations": [
+       {
+        "op": "lowpass",
+        "hz": 2600
+       }
+      ],
+      "output": "{tmp}/alarm_two_tone_horn_echo.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_two_tone_horn_dry.wav",
+      "operations": [
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_two_tone_horn_echo.wav",
+        "at": 0.19,
+        "gain_db": -7
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_two_tone_horn_echo.wav",
+        "at": 0.38,
+        "gain_db": -17
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_two_tone_horn_echo.wav",
+        "at": 0.57,
+        "gain_db": -27
+       },
+       {
+        "op": "trim_silence",
+        "threshold_db": -60,
+        "pad_ms": 0
+       },
+       {
+        "op": "fade_out",
+        "seconds": 0.05
+       },
+       {
+        "op": "normalize_lufs",
+        "lufs": -16,
+        "measure": "momentary_max",
+        "ceiling_db": -1.0
+       }
+      ],
+      "output": "{out}",
+      "overwrite": true
+     }
+    }
+   ],
+   "checks": [
+    {
+     "tool": "audio_analyze",
+     "field": "levels.clipped_samples",
+     "expect": 0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.true_peak_dbtp",
+     "max": -1.0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.lufs_momentary_max",
+     "expect": -16,
+     "tol": 0.1
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "silence.leading_s",
+     "max": 0.005
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "edges.end_amplitude",
+     "max": 0.01
+    }
+   ]
+  },
+  {
+   "file": "alarm_approaching_pulse.wav",
+   "description": "A low pulsing beat that speeds up under steady pings and ends in a tight burst: time is running out.",
+   "steps": [
+    {
+     "tool": "audio_synthesize",
+     "args": {
+      "spec": {
+       "sample_rate": 48000,
+       "seed": 2432,
+       "layers": [
+        {
+         "wave": "noise",
+         "start": 0.0,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 2.61,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 0.2,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 3.52,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 0.388,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 4.3,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 0.5647,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 4.98,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 0.7308,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 5.57,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 0.887,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 6.09,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 1.0338,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 6.55,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 1.1717,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 6.96,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 1.3014,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 7.33,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 1.4234,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 7.67,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 1.5379,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 7.97,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 1.6457,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 8.25,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 1.7469,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 8.5,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 1.8421,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 8.73,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "noise",
+         "start": 1.9316,
+         "duration": 0.08,
+         "highpass": 270,
+         "lowpass": 650,
+         "gain_db": 8.94,
+         "envelope": {
+          "attack": 0.008,
+          "decay": 0.05,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 0,
+         "duration": 0.3,
+         "gain_db": -24.79,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0288,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 0,
+         "duration": 0.3,
+         "gain_db": -20.57,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0648,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 0,
+         "duration": 0.3,
+         "gain_db": -23.45,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.126,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 0,
+         "duration": 0.3,
+         "gain_db": -33.31,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.234,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 0.6,
+         "duration": 0.3,
+         "gain_db": -24.79,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0288,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 0.6,
+         "duration": 0.3,
+         "gain_db": -20.57,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0648,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 0.6,
+         "duration": 0.3,
+         "gain_db": -23.45,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.126,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 0.6,
+         "duration": 0.3,
+         "gain_db": -33.31,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.234,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.1,
+         "duration": 0.3,
+         "gain_db": -24.79,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0288,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.1,
+         "duration": 0.3,
+         "gain_db": -20.57,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0648,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.1,
+         "duration": 0.3,
+         "gain_db": -23.45,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.126,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.1,
+         "duration": 0.3,
+         "gain_db": -33.31,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.234,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.5,
+         "duration": 0.3,
+         "gain_db": -24.79,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0288,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.5,
+         "duration": 0.3,
+         "gain_db": -20.57,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0648,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.5,
+         "duration": 0.3,
+         "gain_db": -23.45,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.126,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.5,
+         "duration": 0.3,
+         "gain_db": -33.31,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.234,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.8,
+         "duration": 0.3,
+         "gain_db": -24.79,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0288,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.8,
+         "duration": 0.3,
+         "gain_db": -20.57,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0648,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.8,
+         "duration": 0.3,
+         "gain_db": -23.45,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.126,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1250,
+         "start": 1.8,
+         "duration": 0.3,
+         "gain_db": -33.31,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.234,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.05,
+         "duration": 0.3,
+         "gain_db": -23.45,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.016,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.05,
+         "duration": 0.3,
+         "gain_db": -19.24,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.036,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.05,
+         "duration": 0.3,
+         "gain_db": -22.11,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.07,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.05,
+         "duration": 0.3,
+         "gain_db": -31.97,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.13,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.17,
+         "duration": 0.3,
+         "gain_db": -23.45,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.016,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.17,
+         "duration": 0.3,
+         "gain_db": -19.24,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.036,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.17,
+         "duration": 0.3,
+         "gain_db": -22.11,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.07,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.17,
+         "duration": 0.3,
+         "gain_db": -31.97,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.13,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.29,
+         "duration": 0.3,
+         "gain_db": -23.45,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.016,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.29,
+         "duration": 0.3,
+         "gain_db": -19.24,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.036,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.29,
+         "duration": 0.3,
+         "gain_db": -22.11,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.07,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.29,
+         "duration": 0.3,
+         "gain_db": -31.97,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.13,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.41,
+         "duration": 0.3,
+         "gain_db": -23.45,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.016,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.41,
+         "duration": 0.3,
+         "gain_db": -19.24,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.036,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.41,
+         "duration": 0.3,
+         "gain_db": -22.11,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.07,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.41,
+         "duration": 0.3,
+         "gain_db": -31.97,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.13,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.53,
+         "duration": 0.3,
+         "gain_db": -23.45,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.016,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.53,
+         "duration": 0.3,
+         "gain_db": -19.24,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.036,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.53,
+         "duration": 0.3,
+         "gain_db": -22.11,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.07,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 1568,
+         "start": 2.53,
+         "duration": 0.3,
+         "gain_db": -31.97,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.13,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        }
+       ]
+      },
+      "output": "{tmp}/alarm_approaching_pulse_dry.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_approaching_pulse_dry.wav",
+      "operations": [
+       {
+        "op": "lowpass",
+        "hz": 2600
+       }
+      ],
+      "output": "{tmp}/alarm_approaching_pulse_echo.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_approaching_pulse_dry.wav",
+      "operations": [
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_approaching_pulse_echo.wav",
+        "at": 0.19,
+        "gain_db": -7
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_approaching_pulse_echo.wav",
+        "at": 0.38,
+        "gain_db": -17
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_approaching_pulse_echo.wav",
+        "at": 0.57,
+        "gain_db": -27
+       },
+       {
+        "op": "trim_silence",
+        "threshold_db": -60,
+        "pad_ms": 0
+       },
+       {
+        "op": "fade_out",
+        "seconds": 0.05
+       },
+       {
+        "op": "normalize_lufs",
+        "lufs": -16,
+        "measure": "momentary_max",
+        "ceiling_db": -1.0
+       }
+      ],
+      "output": "{out}",
+      "overwrite": true
+     }
+    }
+   ],
+   "checks": [
+    {
+     "tool": "audio_analyze",
+     "field": "levels.clipped_samples",
+     "expect": 0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.true_peak_dbtp",
+     "max": -1.0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.lufs_momentary_max",
+     "expect": -16,
+     "tol": 0.1
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "silence.leading_s",
+     "max": 0.005
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "edges.end_amplitude",
+     "max": 0.01
+    }
+   ]
+  },
+  {
+   "file": "alarm_descending_pings.wav",
+   "description": "Three pings stepping down onto a deep thud, three times: something is dropping or falling out of range.",
+   "steps": [
+    {
+     "tool": "audio_synthesize",
+     "args": {
+      "spec": {
+       "sample_rate": 48000,
+       "seed": 2304,
+       "layers": [
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 0,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0248,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 0,
+         "gain_db": -19.88,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0558,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 0,
+         "gain_db": -22.76,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1085,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 0,
+         "gain_db": -32.62,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.147,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 0.45,
+         "duration": 0.4,
+         "gain_db": -21.77,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.04,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 0.45,
+         "duration": 0.4,
+         "gain_db": -17.55,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.09,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 0.45,
+         "duration": 0.4,
+         "gain_db": -20.43,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.175,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 0.45,
+         "duration": 0.4,
+         "gain_db": -30.29,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.325,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 0.45,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -29.47,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.04,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 0.45,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -25.26,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.09,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 0.45,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -28.13,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.175,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 0.45,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -37.99,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.325,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 0.95,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0248,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 0.95,
+         "gain_db": -19.88,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0558,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 0.95,
+         "gain_db": -22.76,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1085,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 0.95,
+         "gain_db": -32.62,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.147,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 1.4,
+         "duration": 0.4,
+         "gain_db": -21.77,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.04,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 1.4,
+         "duration": 0.4,
+         "gain_db": -17.55,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.09,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 1.4,
+         "duration": 0.4,
+         "gain_db": -20.43,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.175,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 1.4,
+         "duration": 0.4,
+         "gain_db": -30.29,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.325,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 1.4,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -29.47,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.04,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 1.4,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -25.26,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.09,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 1.4,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -28.13,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.175,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 1.4,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -37.99,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.325,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 1.9,
+         "gain_db": -24.1,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0248,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 1.9,
+         "gain_db": -19.88,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.0558,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 1.9,
+         "gain_db": -22.76,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.1085,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "sequence": [
+          [
+           "A6",
+           0.15
+          ],
+          [
+           "F6",
+           0.15
+          ],
+          [
+           "C#6",
+           0.15
+          ]
+         ],
+         "start": 1.9,
+         "gain_db": -32.62,
+         "envelope": {
+          "attack": 0.003,
+          "decay": 0.147,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 2.35,
+         "duration": 0.4,
+         "gain_db": -21.77,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.04,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 2.35,
+         "duration": 0.4,
+         "gain_db": -17.55,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.09,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 2.35,
+         "duration": 0.4,
+         "gain_db": -20.43,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.175,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "sine",
+         "freq": 120,
+         "freq_end": 40,
+         "start": 2.35,
+         "duration": 0.4,
+         "gain_db": -30.29,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.325,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 2.35,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -29.47,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.04,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 2.35,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -25.26,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.09,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 2.35,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -28.13,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.175,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        },
+        {
+         "wave": "saw",
+         "freq": 240,
+         "freq_end": 80,
+         "start": 2.35,
+         "lowpass": 900,
+         "duration": 0.35,
+         "gain_db": -37.99,
+         "envelope": {
+          "attack": 0.004,
+          "decay": 0.325,
+          "sustain": 0.0,
+          "release": 0.0
+         }
+        }
+       ]
+      },
+      "output": "{tmp}/alarm_descending_pings_dry.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_descending_pings_dry.wav",
+      "operations": [
+       {
+        "op": "lowpass",
+        "hz": 2600
+       }
+      ],
+      "output": "{tmp}/alarm_descending_pings_echo.wav",
+      "overwrite": true
+     }
+    },
+    {
+     "tool": "audio_process",
+     "args": {
+      "path": "{tmp}/alarm_descending_pings_dry.wav",
+      "operations": [
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_descending_pings_echo.wav",
+        "at": 0.19,
+        "gain_db": -7
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_descending_pings_echo.wav",
+        "at": 0.38,
+        "gain_db": -17
+       },
+       {
+        "op": "mix",
+        "path": "{tmp}/alarm_descending_pings_echo.wav",
+        "at": 0.57,
+        "gain_db": -27
+       },
+       {
+        "op": "trim_silence",
+        "threshold_db": -60,
+        "pad_ms": 0
+       },
+       {
+        "op": "fade_out",
+        "seconds": 0.05
+       },
+       {
+        "op": "normalize_lufs",
+        "lufs": -16,
+        "measure": "momentary_max",
+        "ceiling_db": -1.0
+       }
+      ],
+      "output": "{out}",
+      "overwrite": true
+     }
+    }
+   ],
+   "checks": [
+    {
+     "tool": "audio_analyze",
+     "field": "levels.clipped_samples",
+     "expect": 0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.true_peak_dbtp",
+     "max": -1.0
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "levels.lufs_momentary_max",
+     "expect": -16,
+     "tol": 0.1
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "silence.leading_s",
+     "max": 0.005
+    },
+    {
+     "tool": "audio_analyze",
+     "field": "edges.end_amplitude",
+     "max": 0.01
+    }
+   ]
+  }
+ ]
+}
