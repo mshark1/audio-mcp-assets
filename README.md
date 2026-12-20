@@ -80,6 +80,11 @@ notifications, coin, jump, laser, explosion and more), also CC0 and synthesized 
 listened to by a person, and checked for resemblance to famous game sounds. Its README explains the provenance,
 including one design that was withdrawn for sounding like a famous effect.
 
+## Also in this repository: alarm sounds
+
+[`sfx-alarms/`](sfx-alarms/) has 8 attention-getting alarms of about 3 to 4 seconds (pings, horns, a bell and sweeps), also CC0
+and synthesized from recipes, and loudness-matched.
+
 ## Perception benchmark: can an AI hear these properties?
 
 [`perception-benchmark/`](perception-benchmark/) has 193 machine-gradable questions about 94 files (these reference
