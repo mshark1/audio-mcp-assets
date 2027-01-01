@@ -20,6 +20,10 @@ jobs:
       - run: python -m pip install numpy scipy soundfile pyloudnorm
       - name: Independent ground-truth check (no audio-mcp code)
         run: python tools/verify_independent.py reference-signals
+      - name: Compare the pitched files with a second synthesizer
+        run: |
+          python -m pip install --no-deps "music==2.6.1"
+          python tools/verify_against_music.py reference-signals
       - name: Resemblance check against famous jingles and sound marks
         run: |
           python tools/similarity_check.py sfx-retro-ui

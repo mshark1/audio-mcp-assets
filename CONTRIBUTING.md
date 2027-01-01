@@ -28,7 +28,9 @@ contribution has to be something that *can* be given away freely.
 ## Reference signals
 
 Test signals have to be correct rather than pleasant: add `checks` that pin each file to its intended values,
-and, where possible, an independent check in `tools/verify_independent.py` that uses no audio-mcp code.
+and, where possible, an independent check in `tools/verify_independent.py` that uses no audio-mcp code. A tone, scale,
+chord or sweep can also go into `tools/verify_against_music.py`, which renders it with a second synthesizer and compares
+the waveforms. That script needs `music` (`pip install music`).
 
 ## Reporting a resemblance
 
