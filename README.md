@@ -13,6 +13,9 @@ audio.
   1. `manifest.json`: 51 checks of each file's intended properties, measured with audio-mcp's own analysis tools.
   2. `tools/verify_independent.py`: 32 checks that use **no audio-mcp code at all** (numpy, scipy and pyloudnorm,
      reading the samples directly), so a bug in the tool can't confirm itself.
+- **Six pitched files are also compared with a second synthesizer.** `tools/verify_against_music.py` renders two
+  tones, the scale, the melody, the chord and the sweep again with [music](https://github.com/ttm/music), which shares
+  no code with audio-mcp, and compares the waveforms. It needs `music` (`pip install music`).
 
 All files are 48 kHz, 24-bit WAV.
 
@@ -104,6 +107,8 @@ known by construction and re-measured independently.
 pip install "audio-mcp>=0.2.0" pyloudnorm   # 0.2.0 added the features this pack needs
 python tools/build.py reference-signals               # regenerate every file via MCP and re-verify
 python tools/verify_independent.py reference-signals  # independent cross-check
+pip install "music==2.6.1"                            # only for the next line
+python tools/verify_against_music.py reference-signals  # six pitched files against a second synthesizer
 ```
 
 To add a signal or a sound, see [CONTRIBUTING.md](CONTRIBUTING.md) (design rules and checks). Building this pack
